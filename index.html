@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To Tola ✦ A Little Surprise</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Nunito:wght@600;800;900&display=swap');
+:root{--ink:#f8f2ff;--muted:#c9bddc;--pink:#ff9bd2;--lav:#c8a7ff;--blue:#8fd7ff}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;color:var(--ink);font-family:'Cairo',sans-serif;background:radial-gradient(ellipse at 20% 15%,#45306f 0,transparent 35%),radial-gradient(ellipse at 85% 70%,#253b70 0,transparent 38%),linear-gradient(145deg,#090b1d,#17112e 55%,#101b36);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#c9a8ff 1px,transparent 1.5px);background-size:83px 83px,127px 127px;background-position:0 0,35px 48px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.9;filter:brightness(1.7)}} @keyframes float{50%{transform:translateY(-13px) rotate(4deg)}} @keyframes appear{from{opacity:0;transform:translateY(15px) scale(.98)}to{opacity:1;transform:none}} @keyframes glow{50%{box-shadow:0 0 35px #d28dff88}}
+.wrap{position:relative;z-index:1;width:min(760px,92%);margin:auto;padding:28px 0 55px}.top{display:flex;justify-content:space-between;align-items:center;color:#d8c8f2;font:800 12px Nunito,sans-serif;letter-spacing:2px}.pill{border:1px solid #ffffff2c;border-radius:99px;padding:7px 12px;background:#ffffff0b}
+.hero{text-align:center;padding:56px 10px 32px}.planet{font-size:66px;display:inline-block;filter:drop-shadow(0 0 20px #d5a5ff);animation:float 4s ease-in-out infinite}.eyebrow{color:var(--pink);font:900 12px Nunito,sans-serif;letter-spacing:3px;margin:12px 0}.hero h1{font-size:clamp(38px,9vw,66px);line-height:1.15;margin:8px 0;background:linear-gradient(90deg,#fff,#e5baff,#91dfff);background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:15px;line-height:1.9;max-width:510px;margin:12px auto 24px}
+button{font-family:inherit;cursor:pointer;border:0;color:#211632;font-weight:800;border-radius:15px;padding:13px 22px;background:linear-gradient(110deg,#ffb2dc,#c8a7ff 55%,#9de2ff);box-shadow:0 8px 26px #bd8cff3b;transition:.2s}button:hover{transform:translateY(-2px);filter:brightness(1.08)}button:active{transform:scale(.97)}
+.section{background:linear-gradient(145deg,#ffffff12,#ffffff06);border:1px solid #ffffff20;border-radius:24px;padding:23px;margin:17px 0;backdrop-filter:blur(8px);box-shadow:0 15px 50px #0002;animation:appear .6s both}.section h2{margin:0 0 7px;font-size:21px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}.date{display:flex;justify-content:center;gap:10px;align-items:center;flex-wrap:wrap;margin:20px 0}.date span{background:#ffffff12;border:1px solid #ffffff1c;border-radius:15px;padding:12px 17px;font:900 22px Nunito;color:#f5dcff}.date small{display:block;font:600 10px Cairo;color:#c9bddc;text-align:center}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.card{background:#ffffff0c;border:1px solid #ffffff1a;border-radius:18px;padding:16px;text-align:center;min-height:125px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.2s}.card:hover{background:#ffffff17;transform:translateY(-3px)}.card .emoji{font-size:28px}.card strong{font-size:14px}.card small{color:var(--muted);font-size:11px}.message{display:none;margin-top:14px;padding:17px;border-radius:16px;background:#d9b8ff16;border:1px solid #d9b8ff40;color:#fff;line-height:1.9;animation:appear .35s}.message.show{display:block}.surprise{text-align:center}.surprise .box{font-size:62px;display:block;margin:10px auto;animation:float 3s infinite}.footer{text-align:center;color:#a99cbd;font-size:12px;padding:22px 0}.spark{color:#ffb5df}.hidden{display:none!important}
+@media(max-width:480px){.section{padding:18px}.cards{gap:9px}.card{padding:12px;min-height:115px}.hero{padding-top:42px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>✦ LITTLE UNIVERSE</span><span class="pill">MADE FOR TOLA ♡</span></div>
+  <header class="hero">
+    <div class="planet">🌙</div>
+    <div class="eyebrow">A TINY END-OF-YEAR SURPRISE</div>
+    <h1>Hey, Tola!</h1>
+    <p>قبل ما السنة تخلص… فيه مفاجأة صغيرة مستنياكي هنا. مش رسالة عادية، دي شوية نجوم وكلام معمول مخصوص عشانك ✨</p>
+    <button onclick="document.getElementById('journey').scrollIntoView({behavior:'smooth'})">افتحي المفاجأة ↓</button>
+  </header>
+
+  <section class="section" id="journey">
+    <h2>🌟 حكاية بدأت في يوم مميز</h2>
+    <p class="sub">مش لازم تكون عندنا صور وذكريات كتير عشان نحتفل ببداية لطيفة.</p>
+    <div class="date">
+      <span>10 <small>DAY</small></span><b class="spark">✦</b><span>MAY <small>MONTH</small></span><b class="spark">✦</b><span>2026 <small>YEAR</small></span>
+    </div>
+    <p style="text-align:center;color:#e5d8f6;line-height:1.9;margin:0">من اليوم ده بدأت صداقتنا… ودي لوحدها بداية تستاهل تتكتب في صفحة حلوة من السنة.</p>
+  </section>
+
+  <section class="section">
+    <h2>🎀 اختاري نجمة يا تولا</h2>
+    <p class="sub">كل نجمة مخبّية رسالة صغيرة. افتحيهم واحدة واحدة!</p>
+    <div class="cards">
+      <div class="card" onclick="reveal('m1')"><span class="emoji">💌</span><strong>رسالة من القلب</strong><small>اضغطي عشان تفتحيها</small></div>
+      <div class="card" onclick="reveal('m2')"><span class="emoji">😂</span><strong>إعلان مهم جدًا</strong><small>معلومة لا يمكن تجاهلها</small></div>
+      <div class="card" onclick="reveal('m3')"><span class="emoji">✨</span><strong>أمنية للسنة الجديدة</strong><small>افتحي أمنيتك</small></div>
+      <div class="card" onclick="reveal('m4')"><span class="emoji">🏆</span><strong>جائزة تولا</strong><small>مين يا ترى كسب؟</small></div>
+    </div>
+    <div id="m1" class="message">في بداية السنة الجديدة حبيت أقولك إنك أغلى وأعز وأحسن شخص عرفته السنة دي. ووجودك من الحاجات الحلوة اللي حصلتلي، ويا رب تفضلي دايمًا بخير وسعادة. ♡</div>
+    <div id="m2" class="message">تنبيه رسمي 🚨: تم اختيارك ضمن قائمة الأشخاص اللي مسموح لهم يعملوا الي عاوزينه معايا حته لو هتزعلني 😂</div>
+    <div id="m3" class="message">إن شاء الله تكون سنة سعيدة عليكي، وتفرحي وتعملي كل اللي نفسك فيه، وتبقي مبسوطة دايمًا وشطورة، وإن شاء الله تحققي كل أمانيكِ فيها. سنة جميلة عليكي يا تولا! 🌠</div>
+    <div id="m4" class="message">🏅 جائزة ألطف صديقة بدأت معرفتها في 10 مايو تروح إلى… تولا طبعًا! مفيش تصويت ولا لجنة تحكيم 😂💗</div>
+  </section>
+
+  <section class="section surprise">
+    <h2>🎁 آخر مفاجأة</h2>
+    <p class="sub">اضغطي على الهدية… بس استعدي للرسالة الأخيرة.</p>
+    <span class="box" id="gift">🎁</span>
+    <button onclick="openGift()">افتحي الهدية</button>
+    <div id="finalMessage" class="message" style="text-align:center">
+      <strong style="font-size:20px;color:#ffd2ec">Happy New Year, Tola! ✨</strong><br>
+      شكرًا إنك كنتِ جزء من 2026، ويا رب 2027 تكون سنة جميلة عليكي، مليانة حاجات تستاهليها. <br><br>
+      <span style="font-size:22px">See you in the next chapter ♡</span>
+    </div>
+  </section>
+  <div class="footer">MADE WITH ✦ FOR TOLA · 31 DEC 2026</div>
+</div>
+<script>
+function reveal(id){
+  const el=document.getElementById(id);
+  const was=el.classList.contains('show');
+  document.querySelectorAll('.message').forEach(x=>x.classList.remove('show'));
+  if(!was) el.classList.add('show');
+}
+function openGift(){
+  document.getElementById('gift').textContent='💝';
+  document.getElementById('finalMessage').classList.add('show');
+}
+</script>
+</body>
+</html>
